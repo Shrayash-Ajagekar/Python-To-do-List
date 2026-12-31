@@ -1,0 +1,30 @@
+def to_do_list():
+    tasks = []
+    while True:
+        print("1. ADD TASKS ")
+        print("2. REMOVE TASKS ")
+        print("3. SHOW TASKS ")
+        print("4. QUIT ")
+    
+        choice = int(input("ENETR YOUR CHOICE: "))
+        
+        if choice == 1:
+            task = input("ADD TASK: ")
+            tasks.append(task)
+            print("tasks added",tasks)
+        elif choice == 2:
+            task = input("TASK TO REMOVE: ")
+            if task in tasks:
+                tasks.remove(task)
+                print("task removed",tasks)    
+            else:
+                print("NOT FOUND! ")
+        elif choice == 3:
+            for task,i in enumerate(tasks,1):
+                print(f"{task}.{i}")
+        elif choice == 4:
+            break
+        else:
+            print("invalid choice")
+
+to_do_list()
