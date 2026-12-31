@@ -11,10 +11,10 @@ A beginner-friendly, command-line To-Do List application built using Python. It 
 
 ## Tools Used
 -------------------------------------
-VS code
+`VS code`
 
 ## AUTHOR
 -------------------------------------
 
-**`Shrayash Ajagekar Machindra`**
+**`Ajagekar Shrayash Machindra`**
 
