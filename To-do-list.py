@@ -6,7 +6,7 @@ def to_do_list():
         print("3. SHOW TASKS ")
         print("4. QUIT ")
     
-        choice = int(input("ENETR YOUR CHOICE: "))
+        choice = int(input("ENTER YOUR CHOICE: "))
         
         if choice == 1:
             task = input("ADD TASK: ")
