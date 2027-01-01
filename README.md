@@ -1,4 +1,5 @@
-# Python To-Do List Application
+Python To-Do List Application
+==============================
 
 A beginner-friendly, command-line To-Do List application built using Python. It helps users manage their daily tasks through a simple menu-driven interface.
 
