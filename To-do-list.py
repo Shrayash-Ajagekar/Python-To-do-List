@@ -20,8 +20,8 @@ def to_do_list():
             else:
                 print("NOT FOUND! ")
         elif choice == 3:
-            for task,i in enumerate(tasks,1):
-                print(f"{task}.{i}")
+            for i,task in enumerate(tasks,1):
+                print(f"{1}. {task}")
         elif choice == 4:
             break
         else:
